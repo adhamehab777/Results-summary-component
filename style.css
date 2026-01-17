@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+    height: 100vh;
+    background-color: hsl(244, 58%, 95%);
+}
+.contanier{
+  display: flex;
+  background: rgb(234, 234, 234);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+.card{
+    width: 300px;
+    background: linear-gradient(180deg, #6a5af9, #4c3cf0);
+    height: 350px;
+    border-radius: 25px;
+    text-align: center;
+    height: 100%;
+    
+}
+.card h3{
+    color: rgb(237, 237, 237);
+    font-size: 17px;
+    margin-top: 30px;
+}
+.cercle{
+    background: rgba(84, 84, 84, 0.2);
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+      box-shadow:   0 10px 25px rgba(0, 0, 0, 0.25),
+    inset 0 -5px 10px rgba(255, 255, 255, 0.2);
+}
+.degree{
+    font-size: 55px;
+    color: aliceblue;
+    font-weight: bold;
+}
+small{
+    color: rgba(239, 239, 239, 0.386);
+    margin-top: 5px;
+}
+h2{
+    color: rgb(236, 236, 236);
+    margin-top: 45px;
+}
+.bio{
+    font-size: 15px;
+    color: rgb(214, 214, 214);
+    letter-spacing: 1px;
+}
+.card2{
+    width: 300px;
+    padding: 30px;
+}
+.card2 h3{
+    color:rgb(28, 28, 28) ;
+}
+.item{
+    background-color: rgb(206, 190, 190);
+    margin: 15px 0;
+    width: 250px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.reaction { background: #fff0f0; color: #d9534f; }
+.memory   { background: #fff7e6; color: #f0ad4e; }
+.verbal   { background: #e8fff5; color: #28a745; }
+.visual   { background: #eef2ff; color: #4e5df0; }
+
+button{
+    background-color: #161336;
+    color: rgb(240, 240, 240);
+    width: 100%;
+    border-radius: 25px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.attribution{
+    margin-top: 5px;
+    background-color: #cfcfcf;
+}
